@@ -1,0 +1,46 @@
+# Виртуальные окружения Python
+.venv/
+.venv1/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Кэш моделей и системный кэш
+.cache/
+agent/.cache/
+installed_model/
+
+# Модели машинного обучения (весят много)
+yolo_models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Датасеты (весят очень много, их не хранят в Git)
+Tooth_dataset/
+yolo_data/
+
+# Результаты обучения (папки runs от YOLO)
+runs/
+
+# Логи
+*.log
+dental_analysis.log
+agent/dental_system.log
+
+# Файлы с секретами и токенами (ОЧЕНЬ ВАЖНО!)
+.env
+agent/.env
+
+# Настройки редакторов кода
+.vscode/
+.idea/
+
+# Временные и ненужные файлы
+get-pip.py
+pnggg/
